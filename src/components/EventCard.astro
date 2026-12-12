@@ -10,6 +10,7 @@ const search = [e.data.title, e.data.area, e.body ?? ''].join(' ').toLowerCase()
 ---
 <li data-event data-date={isoDay(e.data.date)} data-search={search} class:list={['relative flex gap-5 overflow-hidden rounded-2xl bg-sand p-5', e.data.image && 'transition-shadow hover:shadow-md']}>
   <div class="flex h-20 w-20 shrink-0 flex-col items-center justify-center rounded-xl bg-ink text-cream">
+    <span class="text-xs uppercase">{e.data.date.toLocaleDateString('de-CH', { weekday: 'short', timeZone: 'UTC' })}</span>
     <span class="text-2xl font-bold leading-none">{e.data.date.getUTCDate()}</span>
     <span class="text-xs uppercase">{e.data.date.toLocaleDateString('de-CH', { month: 'short', timeZone: 'UTC' })}</span>
   </div>
