@@ -1,5 +1,5 @@
 ---
-title: OLDIES NIGHT mit DJ VIAD
+title: OLDIES NIGHT mit DJ VLADI
 date: 2027-01-21
 time: '20.00'
 area: Saloon
