@@ -1,5 +1,5 @@
 ---
-title: Weihnachts Ladies Night mit DJ Yeti
+title: Weihnachts Ladies Night mit DJ Yeti und DUKES TÄNZER
 date: 2026-12-24
 time: '20.30'
 area: Dukes Club
