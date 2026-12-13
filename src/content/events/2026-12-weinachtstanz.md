@@ -1,5 +1,5 @@
 ---
-title: WEINACHTSTANZ
+title: WEINACHTSTANZ und DUKES TÄNZER
 date: 2026-12-25
 time: '20.30'
 area: Eventsaal
