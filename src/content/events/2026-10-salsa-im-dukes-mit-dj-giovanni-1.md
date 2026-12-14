@@ -1,6 +1,6 @@
 ---
 title: Salsa im Dukes mit DJ GIOVANNI
-date: 2027-01-01
+date: 2027-01-08
 time: '21.15'
 area: Eventsaal
 price: ''
