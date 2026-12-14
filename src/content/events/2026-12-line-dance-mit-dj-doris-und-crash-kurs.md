@@ -1,6 +1,6 @@
 ---
 title: LINE DANCE mit DJ DORIS und Crash-Kurs
-date: 2026-01-15
+date: 2027-01-15
 time: '19.15'
 area: Dukes Club
 price: ''
