@@ -1,5 +1,5 @@
 ---
-title: WEINACHTS TANZ mit DJ DUKES
+title: WEINACHTS TANZ mit DJ DUKES und DUKES TÄNZER
 date: 2026-12-25
 time: '20.30'
 area: Eventsaal
